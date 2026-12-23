@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>พอร์ตโฟลิโอของฉัน</title>
+    <!-- เพิ่ม Bootstrap CSS (ต้องอยู่ก่อน style.css เพื่อให้กฎของเราชนะ) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- ย้าย link style.css มาไว้ใน head หลัง Bootstrap -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ครอบโครงสร้างหน้าเว็บทั้งหมดด้วย div.page -->
+    <div class="page">
+        <!-- ส่วนหัวของหน้าเว็บ (เพิ่ม id="home") -->
+        <header id="home">
+            <h1 class="site-title">พอร์ตโฟลิโอของฉัน</h1>
+        </header>
+
+        <!-- เมนูนำทาง (ย้ายออกมาเป็น sidebar ระหว่าง header กับ main) -->
+        <nav class="menu">
+            <a href="#home">หน้าแรก</a>
+            <a href="#skills">ทักษะ</a>
+            <a href="contact.html">ติดต่อ</a>
+        </nav>
+
+        <!-- ส่วนเนื้อหาหลักของหน้าเว็บ -->
+        <main>
+            <!-- ย่อหน้าแนะนำตัวของฉัน (ย้ายเข้ามาใน main เพื่อให้เข้ากับ layout) -->
+            <p>
+                ฉันชื่อ รัฐภูมิ ศิริเอก กำลังศึกษารายวิชา
+                <strong>Front-End Web Development</strong> และสนใจงานด้าน
+                <em>UI/UX</em> เป็นพิเศษ
+                <!-- เพิ่ม Github มา -->
+                <a href="https://www.instagram.com/guy_say.yes/">instagram ของฉัน</a>
+                <a href="https://github.com/68160044-art/88726065.git">Github ของฉัน</a>
+            </p>
+            <hr>
+
+            <!-- ส่วนแสดงทักษะที่กำลังศึกษา -->
+            <section id="skills">
+                <h2>ทักษะที่กำลังศึกษา</h2>
+                <!-- แปลงการ์ดทักษะให้ใช้ระบบ Grid ของ Bootstrap -->
+                <div class="container">
+                    <ul class="row list-unstyled">
+                        <li class="col-12 col-md-4">
+                            <div class="card">
+                                <div class="card-body">HTML</div>
+                            </div>
+                        </li>
+                        <li class="col-12 col-md-4">
+                            <div class="card">
+                                <div class="card-body">CSS</div>
+                            </div>
+                        </li>
+                        <li class="col-12 col-md-4">
+                            <div class="card">
+                                <div class="card-body">JavaScript</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- ย่อหน้าประสบการณ์หรือผลงาน -->
+                <h2>ประสบการณ์หรือผลงาน</h2>
+                <p>ประสบการณ์หรือผลงานที่ได้เรียนมาระหว่างเรียนมหาลัยบูรพา</p>
+                <ul>
+                    <li>ได้ศึกษาการใช้ HTML</li>
+                    <li>ได้ศึกษาการใช้ CSS</li>
+                    <li>ได้ทดลองทำโปรเจกต์เขียนเว็บ</li>
+                </ul>
+            </section>
+
+            <!-- ส่วนตารางแสดงรายวิชาที่ลงทะเบียน -->
+            <section>
+                <h2>รายวิชาที่ลงทะเบียน</h2>
+                <table>
+                    <caption>
+                        รายวิชาที่ลงทะเบียนภาคเรียนนี้
+                    </caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">รหัสวิชา</th>
+                            <th scope="col">ชื่อวิชา</th>
+                            <th scope="col">หน่วยกิต</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>88726065</td>
+                            <td>Front-End Web Development</td>
+                            <td>3</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- เพิ่มปุ่มและ Loading Spinner ชั่วคราว (ใช้ .btn-custom ไม่ชนกับ Bootstrap) -->
+            <button class="btn-custom">กดตรงนี้</button>
+
+            <!-- เพิ่มปุ่มติดต่อฉันที่ออกแบบจาก Figma -->
+            <button class="btn-contact">ติดต่อฉัน</button>
+
+
+
+            <!-- รูปภาพประกอบ (ย้ายเข้ามาใน main เพื่อให้เข้ากับ layout) -->
+            <img src="Cat GIF.gif" alt="cat">
+        </main>
+
+
+        <!-- ส่วนท้ายหน้า -->
+        <footer>
+            <p>&copy; 2569 นายรัฐภูมิ ศิริเอก</p>
+        </footer>
+    </div>
+
+    <!-- เชื่อมไฟล์ JavaScript (วางก่อนปิด body) -->
+    <script src="script.js"></script>
+</body>
+
+</html>
